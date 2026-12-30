@@ -1,4 +1,4 @@
-# 🔐 Password Strength Predictor
+# Password Strength Predictor
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -7,7 +7,7 @@
 
 A web application that predicts password strength using a trained Machine Learning classification model. It combines a **FastAPI** backend with an interactive **Angular** frontend.
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [Application Preview](#-application-preview)
 - [Features](#-features)
@@ -18,7 +18,7 @@ A web application that predicts password strength using a trained Machine Learni
 - [Model Evaluation](#-model-evaluation)
 - [Author](#-author)
 
-## 🖼 Application Preview
+##  Application Preview
 
 ### Home Page
 
@@ -32,7 +32,7 @@ A web application that predicts password strength using a trained Machine Learni
 
 <img width="813" height="149" alt="FastAPI interactive documentation" src="https://github.com/user-attachments/assets/cc856ece-c699-4f1a-85dd-6400813274cf" />
 
-## ✨ Features
+## Features
 
 - Password strength prediction with a trained Machine Learning model
 - Data preprocessing and model training
@@ -42,7 +42,7 @@ A web application that predicts password strength using a trained Machine Learni
 
 > **Note:** This is a demonstration project. Avoid entering your real passwords.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer | Technologies |
 |---|---|
@@ -50,7 +50,7 @@ A web application that predicts password strength using a trained Machine Learni
 | Machine Learning | Scikit-learn, Pandas, Joblib |
 | Frontend | Angular, TypeScript, HTML, CSS |
 
-## 🧠 Machine Learning Workflow
+##  Machine Learning Workflow
 
 1. Data collection and exploration
 2. Data preprocessing
@@ -61,7 +61,7 @@ A web application that predicts password strength using a trained Machine Learni
 7. Model serialization with Joblib
 8. Integration into the FastAPI backend
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 password-strength-predictor/
@@ -81,7 +81,7 @@ password-strength-predictor/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -134,7 +134,7 @@ npx ng serve
 
 Application: http://localhost:4200
 
-## 📊 Model Evaluation
+##  Model Evaluation
 
 The model is evaluated with standard classification metrics: accuracy, precision, recall and F1-score.
 
@@ -147,9 +147,9 @@ The model is evaluated with standard classification metrics: accuracy, precision
 | F1-score  |       |
 -->
 
-## 👩‍💻 Author
+##  Author
 
 **Zineb NASSIHI**
 Software Development | Machine Learning | Data Science
 
-GitHub: [@nassihi](https://github.com/nassihi)
+GitHub: [@nassihiZ]([https://github.com/nassihi](https://github.com/nassihiZ))
