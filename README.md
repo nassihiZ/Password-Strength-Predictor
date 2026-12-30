@@ -65,6 +65,7 @@ A web application that predicts password strength using a trained Machine Learni
 
 ```text
 password-strength-predictor/
+├── .github/
 ├── backend/
 │   ├── app/
 │   │   ├── api/
@@ -76,7 +77,9 @@ password-strength-predictor/
 │   ├── src/
 │   ├── angular.json
 │   └── package.json
-├── screenshots/
+├── notebooks/
+│   ├── data.csv
+│   └── password_strength_prediction.ipynb
 ├── .gitignore
 └── README.md
 ```
